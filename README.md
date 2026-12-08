@@ -1,1 +1,1 @@
-# PlantVisionAI
+# LeafVisionAI
